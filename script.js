@@ -255,7 +255,7 @@ const H = {
       const max = Math.max(0, track.scrollWidth - window.innerWidth);
       track.style.setProperty('--x', (-p * max).toFixed(1) + 'px');
       const c = $('#svcCount');
-      if (c) c.textContent = String(Math.min(6, Math.round(p * 5) + 1)).padStart(2, '0') + ' / 06';
+      if (c) c.textContent = String(Math.min(7, Math.round(p * 6) + 1)).padStart(2, '0') + ' / 07';
     } else {
       const cards = $$('.card', track);
       cards.forEach((card, i) => {

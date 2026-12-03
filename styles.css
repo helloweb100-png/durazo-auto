@@ -517,8 +517,8 @@ h3{font:800 1.7rem/1 var(--f-d);text-transform:uppercase}
   .rail{display:none}
 
   /* Servicios: pista horizontal fijada */
-  .svc{height:500vh}
-  .svc__sticky{position:sticky;top:0;height:100svh;overflow:clip;display:flex;flex-direction:column;justify-content:center;gap:24px}
+  .svc{height:620vh}
+  .svc .svc__sticky{position:sticky;top:0;height:100svh;overflow:clip;display:flex;flex-direction:column;justify-content:center;gap:24px}
   .svc__head{padding-top:70px;padding-bottom:0;display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px}
   .svc__head .fig{grid-column:1/-1;margin-bottom:0}
   .svc__meta{display:flex;flex-direction:column;align-items:flex-end;gap:10px;min-width:180px}
